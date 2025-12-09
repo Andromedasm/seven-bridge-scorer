@@ -10,7 +10,7 @@ import { cn } from '@/lib/utils';
 const fetcher = (url: string) => fetch(url).then((res) => res.json());
 
 function getRankBadge(rank: number) {
-  const medals = ['🥇', '🥈', '🥉', '🪨'];
+  const medals = ['🥇', '🥈', '🥉', '🤡'];
   if (rank < 4) {
     // 【修改】: 增大奖牌尺寸
     return <span className="text-4xl md:text-5xl">{medals[rank]}</span>;
